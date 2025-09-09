@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch Search</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .search-box {
+      margin: 20px auto;
+      max-width: 500px;
+      display: flex;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px 0 0 8px;
+      font-size: 1rem;
+    }
+
+    .search-box button {
+      padding: 10px 20px;
+      border: none;
+      background: #ff9800;
+      color: white;
+      border-radius: 0 8px 8px 0;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .search-box button:hover {
+      background: #e68900;
+    }
+
+    .links {
+      margin-top: 40px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #2196f3;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background: #0b7dda;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Watch Search</h1>
+    <p>Find your perfect watch online</p>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="query" placeholder="Search for watches...">
+    <button onclick="searchGoogle()">Search</button>
+  </div>
+
+  <div class="links">
+    <a href="https://www.google.com/search?q=watches" target="_blank">Google</a>
+    <a href="https://www.amazon.in/s?k=watches" target="_blank">Amazon</a>
+    <a href="https://www.flipkart.com/search?q=watches" target="_blank">Flipkart</a>
+    <a href="https://www.youtube.com/results?search_query=watches+review" target="_blank">YouTube Reviews</a>
+    <a href="https://www.google.com/search?q=watches&tbm=isch" target="_blank">Images</a>
+  </div>
+
+  <footer>
+    © 2025 All Rights Reserved.
+  </footer>
+
+  <script>
+    function searchGoogle() {
+      let query = document.getElementById("query").value;
+      if(query) {
+        window.open("https://www.google.com/search?q=" + query + " watches", "_blank");
+      }
+    }
+  </script>
+</body>
+</html>
